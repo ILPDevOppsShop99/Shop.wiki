@@ -1,1 +1,13 @@
-# # # # ## ## ## ### Welcome to the Shop wiki!
+<!doctype html>
+<head>
+       <title>Dev Ops Shop</title>
+       <style>
+              body
+             {
+              background-color:#0000FF;
+             }
+       </style>
+</head>
+<body>
+</body>
+<html>
